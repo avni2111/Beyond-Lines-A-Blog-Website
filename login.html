@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Beyond Lines</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(45deg, #3b82f6, #8b5cf6);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-8 w-auto" src="http://static.photos/minimal/200x200/10" alt="Beyond Lines Logo">
+                        <span class="ml-2 text-xl font-bold gradient-text">Beyond Lines</span>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center">
+                    <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">Home</a>
+                    <a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">About</a>
+                    <a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">Contact</a>
+                    <a href="login.html" class="px-3 py-2 rounded-md text-sm font-medium text-indigo-600">Login/Signup</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Form -->
+    <div class="max-w-md mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="p-6">
+                <div class="flex justify-between mb-6">
+                    <button id="loginTab" class="text-lg font-medium text-indigo-600 border-b-2 border-indigo-600 pb-1">Login</button>
+                    <button id="signupTab" class="text-lg font-medium text-gray-500 hover:text-indigo-600 pb-1">Sign Up</button>
+                </div>
+                
+                <!-- Login Form -->
+                <div id="loginForm">
+                    <div class="mb-4">
+                        <label for="loginEmail" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="loginEmail" class="block w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter your email">
+                    </div>
+                    <div class="mb-6">
+                        <label for="loginPassword" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                        <input type="password" id="loginPassword" class="block w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter your password">
+                    </div>
+                    <button id="loginBtn" class="w-full px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                        Login
+                    </button>
+                    <p class="mt-4 text-center text-sm text-gray-600">
+                        Don't have an account? <a href="#" id="showSignup" class="font-medium text-indigo-600 hover:text-indigo-500">Sign up</a>
+                    </p>
+                </div>
+                
+                <!-- Signup Form -->
+                <div id="signupForm" class="hidden">
+                    <div class="mb-4">
+                        <label for="signupName" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                        <input type="text" id="signupName" class="block w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter your name">
+                    </div>
+                    <div class="mb-4">
+                        <label for="signupEmail" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="signupEmail" class="block w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter your email">
+                    </div>
+                    <div class="mb-6">
+                        <label for="signupPassword" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                        <input type="password" id="signupPassword" class="block w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="Create a password">
+                    </div>
+                    <button id="signupBtn" class="w-full px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                        Sign Up
+                    </button>
+                    <p class="mt-4 text-center text-sm text-gray-600">
+                        Already have an account? <a href="#" id="showLogin" class="font-medium text-indigo-600 hover:text-indigo-500">Login</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+            
+            // Toggle between login and signup forms
+            const loginForm = document.getElementById('loginForm');
+            const signupForm = document.getElementById('signupForm');
+            const loginTab = document.getElementById('loginTab');
+            const signupTab = document.getElementById('signupTab');
+            const showSignup = document.getElementById('showSignup');
+            const showLogin = document.getElementById('showLogin');
+            
+            function switchToSignup() {
+                loginForm.classList.add('hidden');
+                signupForm.classList.remove('hidden');
+                loginTab.classList.remove('text-indigo-600', 'border-indigo-600');
+                loginTab.classList.add('text-gray-500', 'hover:text-indigo-600');
+                signupTab.classList.add('text-indigo-600', 'border-indigo-600');
+                signupTab.classList.remove('text-gray-500', 'hover:text-indigo-600');
+                clearFormErrors();
+            }
+            
+            function switchToLogin() {
+                signupForm.classList.add('hidden');
+                loginForm.classList.remove('hidden');
+                signupTab.classList.remove('text-indigo-600', 'border-indigo-600');
+                signupTab.classList.add('text-gray-500', 'hover:text-indigo-600');
+                loginTab.classList.add('text-indigo-600', 'border-indigo-600');
+                loginTab.classList.remove('text-gray-500', 'hover:text-indigo-600');
+                clearFormErrors();
+            }
+            
+            signupTab.addEventListener('click', switchToSignup);
+            showSignup.addEventListener('click', switchToSignup);
+            loginTab.addEventListener('click', switchToLogin);
+            showLogin.addEventListener('click', switchToLogin);
+            
+            // Form validation functions
+            function validateEmail(email) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return emailRegex.test(email);
+            }
+            
+            function validatePassword(password) {
+                return password.length >= 6;
+            }
+            
+            function showError(inputId, message) {
+                const input = document.getElementById(inputId);
+                const existingError = input.parentNode.querySelector('.error-message');
+                if (existingError) {
+                    existingError.remove();
+                }
+                
+                input.classList.add('border-red-500');
+                input.classList.remove('border-gray-300');
+                
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'error-message text-red-500 text-sm mt-1';
+                errorDiv.textContent = message;
+                input.parentNode.appendChild(errorDiv);
+            }
+            
+            function clearError(inputId) {
+                const input = document.getElementById(inputId);
+                const existingError = input.parentNode.querySelector('.error-message');
+                if (existingError) {
+                    existingError.remove();
+                }
+                input.classList.remove('border-red-500');
+                input.classList.add('border-gray-300');
+            }
+            
+            function clearFormErrors() {
+                const errorMessages = document.querySelectorAll('.error-message');
+                errorMessages.forEach(error => error.remove());
+                
+                const inputs = document.querySelectorAll('input');
+                inputs.forEach(input => {
+                    input.classList.remove('border-red-500');
+                    input.classList.add('border-gray-300');
+                });
+            }
+            
+            function showSuccess(message) {
+                // Create success notification
+                const notification = document.createElement('div');
+                notification.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+                notification.textContent = message;
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.remove();
+                }, 3000);
+            }
+            
+            // Enhanced login functionality
+            document.getElementById('loginBtn').addEventListener('click', function() {
+                const email = document.getElementById('loginEmail').value.trim();
+                const password = document.getElementById('loginPassword').value;
+                
+                clearFormErrors();
+                let hasErrors = false;
+                
+                if (!email) {
+                    showError('loginEmail', 'Email is required');
+                    hasErrors = true;
+                } else if (!validateEmail(email)) {
+                    showError('loginEmail', 'Please enter a valid email address');
+                    hasErrors = true;
+                }
+                
+                if (!password) {
+                    showError('loginPassword', 'Password is required');
+                    hasErrors = true;
+                } else if (!validatePassword(password)) {
+                    showError('loginPassword', 'Password must be at least 6 characters long');
+                    hasErrors = true;
+                }
+                
+                if (!hasErrors) {
+                    // Simulate login process
+                    this.disabled = true;
+                    this.textContent = 'Logging in...';
+                    
+                    setTimeout(() => {
+                        showSuccess('Login successful! Redirecting to home page...');
+                        setTimeout(() => {
+                            window.location.href = 'index.html';
+                        }, 1500);
+                    }, 1000);
+                }
+            });
+            
+            // Enhanced signup functionality
+            document.getElementById('signupBtn').addEventListener('click', function() {
+                const name = document.getElementById('signupName').value.trim();
+                const email = document.getElementById('signupEmail').value.trim();
+                const password = document.getElementById('signupPassword').value;
+                
+                clearFormErrors();
+                let hasErrors = false;
+                
+                if (!name) {
+                    showError('signupName', 'Name is required');
+                    hasErrors = true;
+                } else if (name.length < 2) {
+                    showError('signupName', 'Name must be at least 2 characters long');
+                    hasErrors = true;
+                }
+                
+                if (!email) {
+                    showError('signupEmail', 'Email is required');
+                    hasErrors = true;
+                } else if (!validateEmail(email)) {
+                    showError('signupEmail', 'Please enter a valid email address');
+                    hasErrors = true;
+                }
+                
+                if (!password) {
+                    showError('signupPassword', 'Password is required');
+                    hasErrors = true;
+                } else if (!validatePassword(password)) {
+                    showError('signupPassword', 'Password must be at least 6 characters long');
+                    hasErrors = true;
+                }
+                
+                if (!hasErrors) {
+                    // Simulate signup process
+                    this.disabled = true;
+                    this.textContent = 'Creating Account...';
+                    
+                    setTimeout(() => {
+                        showSuccess('Account created successfully! Redirecting to login...');
+                        setTimeout(() => {
+                            switchToLogin();
+                            document.getElementById('loginEmail').value = email;
+                            document.getElementById('loginPassword').value = password;
+                            this.disabled = false;
+                            this.textContent = 'Sign Up';
+                        }, 1500);
+                    }, 1000);
+                }
+            });
+            
+            // Real-time validation
+            document.getElementById('loginEmail').addEventListener('blur', function() {
+                const email = this.value.trim();
+                if (email && !validateEmail(email)) {
+                    showError('loginEmail', 'Please enter a valid email address');
+                } else {
+                    clearError('loginEmail');
+                }
+            });
+            
+            document.getElementById('loginPassword').addEventListener('blur', function() {
+                const password = this.value;
+                if (password && !validatePassword(password)) {
+                    showError('loginPassword', 'Password must be at least 6 characters long');
+                } else {
+                    clearError('loginPassword');
+                }
+            });
+            
+            document.getElementById('signupName').addEventListener('blur', function() {
+                const name = this.value.trim();
+                if (name && name.length < 2) {
+                    showError('signupName', 'Name must be at least 2 characters long');
+                } else {
+                    clearError('signupName');
+                }
+            });
+            
+            document.getElementById('signupEmail').addEventListener('blur', function() {
+                const email = this.value.trim();
+                if (email && !validateEmail(email)) {
+                    showError('signupEmail', 'Please enter a valid email address');
+                } else {
+                    clearError('signupEmail');
+                }
+            });
+            
+            document.getElementById('signupPassword').addEventListener('blur', function() {
+                const password = this.value;
+                if (password && !validatePassword(password)) {
+                    showError('signupPassword', 'Password must be at least 6 characters long');
+                } else {
+                    clearError('signupPassword');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

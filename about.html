@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Beyond Lines</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(45deg, #3b82f6, #8b5cf6);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-8 w-auto" src="http://static.photos/minimal/200x200/10" alt="Beyond Lines Logo">
+                        <span class="ml-2 text-xl font-bold gradient-text">Beyond Lines</span>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center">
+                    <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">Home</a>
+                    <a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-indigo-600">About</a>
+                    <a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">Contact</a>
+                    <a href="login.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">Login/Signup</a>
+                </div>
+                <div class="-mr-2 flex items-center sm:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="sm:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-indigo-600">Home</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-indigo-600">About</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-indigo-600">Contact</a>
+                <a href="login.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-indigo-600">Login/Signup</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+            <div class="px-6 py-8">
+                <div class="text-center mb-8">
+                    <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 flex items-center justify-center">
+                        <span class="text-4xl font-bold text-white">AJ</span>
+                    </div>
+                    <h1 class="text-4xl font-bold text-gray-900 mb-2">Avni Joshi</h1>
+                    <p class="text-xl text-indigo-600 font-medium">4th Year BTech Computer Science Student</p>
+                    <p class="text-lg text-gray-600">Graphic Era Hill University</p>
+                </div>
+
+                <div class="prose max-w-none">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-4">About Me</h2>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        Hello! I'm Avni Joshi, a passionate 4th year BTech Computer Science student at Graphic Era Hill University. 
+                        I have a deep interest in technology, software development, and creating innovative solutions that make a difference.
+                    </p>
+                    
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        As a computer science student, I'm constantly exploring new technologies and frameworks. I enjoy working on 
+                        projects that challenge me and help me grow as a developer. My journey in tech has been exciting, and I'm 
+                        always eager to learn and contribute to the ever-evolving world of technology.
+                    </p>
+
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Interests & Skills</h3>
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2">Technical Skills</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li>Programming Languages  (C++, C, Python)</li>
+                                <li>Web Development (HTML, CSS, JavaScript)</li>
+                                <li>Database Management</li>
+                                <li>Software Engineering Principles</li>
+                                <li>Problem Solving & Algorithms</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2">Areas of Interest</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li>Machine Learning & AI</li>
+                                <li>Data Science</li>
+                                <li>Full-Stack Development</li>
+                                <li>Cloud Computing</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Academic Journey</h3>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        Currently pursuing my B.Tech. in Computer Science at Graphic Era Hill University, I've been 
+                        exposed to a comprehensive curriculum covering various aspects of computer science. The program has 
+                        provided me with a strong foundation in both theoretical concepts and practical applications.
+                    </p>
+
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        I believe in continuous learning and staying updated with the latest trends in technology. This blog 
+                        platform, "Beyond Lines," is one of my projects where I share my thoughts, experiences, and insights 
+                        about technology, programming, and life as a computer science student.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-12">
+        <div class="max-w-7xl mx-auto py-12 px-4 overflow-hidden sm:px-6 lg:px-8">
+            <nav class="-mx-5 -my-2 flex flex-wrap justify-center" aria-label="Footer">
+                <div class="px-5 py-2">
+                    <a href="about.html" class="text-base text-gray-500 hover:text-gray-900">About</a>
+                </div>
+                <div class="px-5 py-2">
+                    <a href="index.html" class="text-base text-gray-500 hover:text-gray-900">Blog</a>
+                </div>
+                <div class="px-5 py-2">
+                    <a href="contact.html" class="text-base text-gray-500 hover:text-gray-900">Contact</a>
+                </div>
+                <div class="px-5 py-2">
+                    <a href="login.html" class="text-base text-gray-500 hover:text-gray-900">Login</a>
+                </div>
+            </nav>
+            <div class="mt-8 flex justify-center space-x-6">
+                <a href="https://www.linkedin.com/in/avni-joshi-411961255/" class="text-gray-400 hover:text-gray-500" target="_blank">
+                    <i data-feather="linkedin"></i>
+                </a>
+                <a href="https://github.com/avni2111" class="text-gray-400 hover:text-gray-500" target="_blank">
+                    <i data-feather="github"></i>
+                </a>
+                <a href="mailto:avnijoshi2111@gmail.com" class="text-gray-400 hover:text-gray-500">
+                    <i data-feather="mail"></i>
+                </a>
+            </div>
+            <p class="mt-8 text-center text-base text-gray-400">
+                &copy; 2024 Beyond Lines. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+            
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('[aria-controls="mobile-menu"]');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
+                mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
+                mobileMenu.classList.toggle('hidden');
+                
+                // Change icon
+                if (isExpanded) {
+                    mobileMenuButton.innerHTML = '<i data-feather="menu"></i>';
+                } else {
+                    mobileMenuButton.innerHTML = '<i data-feather="x"></i>';
+                }
+                feather.replace();
+            });
+        });
+    </script>
+</body>
+</html>

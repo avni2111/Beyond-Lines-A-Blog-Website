@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Detail | Beyond Lines</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(45deg, #3b82f6, #8b5cf6);
+        }
+        .blog-content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        .blog-content h2 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 2rem 0 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-8 w-auto" src="http://static.photos/minimal/200x200/10" alt="Beyond Lines Logo">
+                        <span class="ml-2 text-xl font-bold gradient-text">Beyond Lines</span>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center">
+                    <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">Home</a>
+                    <a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">About</a>
+                    <a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-indigo-600">Contact</a>
+                    <a href="#" class="px-3 py-2 rounded-md text-sm font-medium text-indigo-600">Logout</a>
+                </div>
+                <div class="-mr-2 flex items-center sm:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Detail Section -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="bg-white shadow rounded-lg overflow-hidden">
+            <img class="w-full h-96 object-cover" src="http://static.photos/technology/1200x630/101" id="blogImage" alt="Blog Cover">
+            
+            <div class="p-8">
+                <div class="flex items-center mb-4">
+                    <span id="blogCategory" class="inline-block bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded-md uppercase font-semibold tracking-wide">Technology</span>
+                    <span id="blogDate" class="ml-auto text-sm text-gray-500">May 15, 2023</span>
+                </div>
+                
+                <h1 id="blogTitle" class="text-3xl font-bold text-gray-800 mb-4">The Future of Artificial Intelligence</h1>
+                
+                <div class="flex items-center mb-6">
+                    <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/1" alt="Author">
+                    <div class="ml-3">
+                        <p id="blogAuthor" class="text-sm font-medium text-gray-900">Jane Smith</p>
+                        <p class="text-sm text-gray-500">Technology Writer</p>
+                    </div>
+                </div>
+                
+                <div id="blogContent" class="blog-content prose max-w-none text-gray-700">
+                    <p>Artificial Intelligence (AI) has become one of the most transformative technologies of the 21st century. From voice assistants to self-driving cars, AI is rapidly changing the way we live and work. But what does the future hold for this revolutionary technology?</p>
+                    
+                    <h2>Current State of AI</h2>
+                    <p>Today, AI technologies are already deeply embedded in our daily lives. Machine learning algorithms power recommendation systems on platforms like Netflix and Amazon, while natural language processing enables virtual assistants like Siri and Alexa to understand and respond to our commands.</p>
+                    
+                    <p>In the business world, AI is helping companies improve efficiency and make better decisions. From predictive analytics in finance to automated customer service chatbots, AI applications are becoming increasingly sophisticated.</p>
+                    
+                    <h2>Emerging AI Technologies</h2>
+                    <p>Several cutting-edge AI technologies are poised to make even greater impacts in the near future:</p>
+                    <ul>
+                        <li><strong>Generative AI:</strong> Models like GPT can create human-like text, images, and even code, opening up new possibilities for content creation and problem-solving.</li>
+                        <li><strong>Explainable AI:</strong> As AI systems become more complex, there's growing demand for models that can explain their decisions in human-understandable terms.</li>
+                        <li><strong>AI-powered robotics:</strong> Combining AI with robotics will lead to more autonomous systems that can operate in unstructured environments.</li>
+                    </ul>
+                    
+                    <h2>The Future Workforce</h2>
+                    <p>One of the most discussed impacts of AI is its effect on jobs. While AI will certainly automate many routine tasks, it's also creating new types of employment. Future workers will need to develop skills that complement AI, such as creativity, emotional intelligence, and complex problem-solving.</p>
+                    
+                    <p>Moreover, as AI takes over repetitive tasks, humans will be freed to focus on higher-value work, potentially leading to more fulfilling careers.</p>
+                    
+                    <h2>Ethical Considerations</h2>
+                    <p>As AI becomes more powerful, questions about ethics and governance become increasingly important. Issues like algorithmic bias, privacy concerns, and the potential for misuse need to be addressed.</p>
+                    
+                    <p>Many experts advocate for the development of ethical AI frameworks and regulations to ensure that these technologies benefit society as a whole.</p>
+                    
+                    <p>The future of AI is both exciting and uncertain. What is clear is that AI will continue to evolve rapidly, bringing both opportunities and challenges. By understanding these developments, we can better prepare for the AI-driven future and ensure that these technologies serve humanity's best interests.</p>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex items-center justify-between">
+                        <div class="flex space-x-4">
+                            <button class="flex items-center text-gray-500 hover:text-indigo-600">
+                                <i data-feather="thumbs-up" class="h-5 w-5 mr-1"></i>
+                                <span id="likeCount">215</span>
+                            </button>
+                            <button class="flex items-center text-gray-500 hover:text-indigo-600 ml-4">
+                                <i data-feather="bookmark" class="h-5 w-5 mr-1"></i>
+                                <span>Save</span>
+                            </button>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-500 hover:text-indigo-600">
+                                <i data-feather="twitter" class="h-5 w-5"></i>
+                            </button>
+                            <button class="text-gray-500 hover:text-indigo-600">
+                                <i data-feather="facebook" class="h-5 w-5"></i>
+                            </button>
+                            <button class="text-gray-500 hover:text-indigo-600">
+                                <i data-feather="linkedin" class="h-5 w-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <!-- Related Blogs -->
+        <div class="mt-12">
+            <h3 class="text-xl font-bold text-gray-800 mb-6">More Like This</h3>
+            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                <div class="bg-white rounded-lg shadow overflow-hidden">
+                    <img class="w-full h-40 object-cover" src="http://static.photos/technology/640x360/909" alt="Related Blog">
+                    <div class="p-4">
+                        <span class="inline-block bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded-md uppercase font-semibold tracking-wide mb-2">Technology</span>
+                        <h4 class="font-medium text-gray-900 mb-1">Blockchain Explained Simply</h4>
+                        <p class="text-sm text-gray-600 line-clamp-2">Demystifying blockchain technology and understanding its potential beyond cryptocurrency.</p>
+                        <a href="blog-detail.html" class="mt-2 inline-flex items-center text-sm font-medium text-indigo-600 hover:text-indigo-500">
+                            Read more <i data-feather="arrow-right" class="h-4 w-4 ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow overflow-hidden">
+                    <img class="w-full h-40 object-cover" src="http://static.photos/office/640x360/606" alt="Related Blog">
+                    <div class="p-4">
+                        <span class="inline-block bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded-md uppercase font-semibold tracking-wide mb-2">Business</span>
+                        <h4 class="font-medium text-gray-900 mb-1">Remote Work Productivity Hacks</h4>
+                        <p class="text-sm text-gray-600 line-clamp-2">How to stay productive and maintain work-life balance while working remotely.</p>
+                        <a href="blog-detail.html" class="mt-2 inline-flex items-center text-sm font-medium text-indigo-600 hover:text-indigo-500">
+                            Read more <i data-feather="arrow-right" class="h-4 w-4 ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow overflow-hidden">
+                    <img class="w-full h-40 object-cover" src="http://static.photos/education/640x360/707" alt="Related Blog">
+                    <div class="p-4">
+                        <span class="inline-block bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded-md uppercase font-semibold tracking-wide mb-2">Psychology</span>
+                        <h4 class="font-medium text-gray-900 mb-1">The Science Behind Morning Routines</h4>
+                        <p class="text-sm text-gray-600 line-clamp-2">Why successful people swear by their morning routines and how to create one that works for you.</p>
+                        <a href="blog-detail.html" class="mt-2 inline-flex items-center text-sm font-medium text-indigo-600 hover:text-indigo-500">
+                            Read more <i data-feather="arrow-right" class="h-4 w-4 ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+            
+            // Like button functionality
+            const likeButton = document.querySelector('.flex.items-center.text-gray-500.hover\\:text-indigo-600');
+            const likeCount = document.getElementById('likeCount');
+            
+            likeButton.addEventListener('click', function() {
+                let count = parseInt(likeCount.textContent);
+                if (this.classList.contains('text-indigo-600')) {
+                    this.classList.remove('text-indigo-600');
+                    likeCount.textContent = count - 1;
+                } else {
+                    this.classList.add('text-indigo-600');
+                    likeCount.textContent = count + 1;
+                }
+            });
+            
+            // Extract blog ID from URL and load corresponding content
+            const urlParams = new URLSearchParams(window.location.search);
+            const blogId = urlParams.get('id');
+            
+            if (blogId) {
+                loadBlogContent(parseInt(blogId));
+            } else {
+                // If no ID provided, show error or redirect
+                showError('Blog not found');
+            }
+        });
+        
+        // Function to load blog content based on ID
+        function loadBlogContent(blogId) {
+            // Get blogs from localStorage
+            const savedBlogs = localStorage.getItem('blogs');
+            let blogs = [];
+            
+            if (savedBlogs) {
+                blogs = JSON.parse(savedBlogs);
+            } else {
+                // Fallback to default blogs if no saved blogs
+                blogs = getDefaultBlogs();
+            }
+            
+            // Find the blog with matching ID
+            const blog = blogs.find(b => b.id === blogId);
+            
+            if (blog) {
+                // Update page title
+                document.title = `${blog.title} | Beyond Lines`;
+                
+                // Update blog content
+                document.getElementById('blogImage').src = blog.image;
+                document.getElementById('blogImage').alt = blog.title;
+                document.getElementById('blogCategory').textContent = blog.category;
+                document.getElementById('blogDate').textContent = blog.date;
+                document.getElementById('blogTitle').textContent = blog.title;
+                document.getElementById('blogAuthor').textContent = blog.author;
+                document.getElementById('likeCount').textContent = blog.likes;
+                
+                // Update blog content - check if it has content property or use summary
+                const contentElement = document.getElementById('blogContent');
+                if (blog.content) {
+                    contentElement.innerHTML = blog.content;
+                } else {
+                    // Fallback to summary if no content
+                    contentElement.innerHTML = `<p>${blog.summary}</p>`;
+                }
+            } else {
+                showError('Blog not found');
+            }
+        }
+        
+        // Function to show error message
+        function showError(message) {
+            const container = document.querySelector('.max-w-4xl.mx-auto.px-4.sm\\:px-6.lg\\:px-8.py-12');
+            container.innerHTML = `
+                <div class="bg-white shadow rounded-lg overflow-hidden">
+                    <div class="p-8 text-center">
+                        <h1 class="text-2xl font-bold text-gray-800 mb-4">${message}</h1>
+                        <p class="text-gray-600 mb-6">The blog you're looking for doesn't exist or has been removed.</p>
+                        <a href="index.html" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700">
+                            <i data-feather="arrow-left" class="h-4 w-4 mr-2"></i>
+                            Back to Home
+                        </a>
+                    </div>
+                </div>
+            `;
+            feather.replace();
+        }
+        
+        // Default blogs data (same as in index.html)
+        function getDefaultBlogs() {
+            return [
+                {
+                    id: 1,
+                    title: "The Future of Artificial Intelligence",
+                    summary: "Exploring how AI is transforming industries and what the future holds for this revolutionary technology.",
+                    category: "Technology",
+                    author: "Jane Smith",
+                    date: "May 15, 2023",
+                    likes: 215,
+                    comments: 0,
+                    image: "http://static.photos/technology/640x360/101",
+                    content: `
+                        <p>Artificial Intelligence (AI) has become one of the most transformative technologies of the 21st century. From voice assistants to self-driving cars, AI is rapidly changing the way we live and work. But what does the future hold for this revolutionary technology?</p>
+                        
+                        <h2>Current State of AI</h2>
+                        <p>Today, AI technologies are already deeply embedded in our daily lives. Machine learning algorithms power recommendation systems on platforms like Netflix and Amazon, while natural language processing enables virtual assistants like Siri and Alexa to understand and respond to our commands.</p>
+                        
+                        <p>In the business world, AI is helping companies improve efficiency and make better decisions. From predictive analytics in finance to automated customer service chatbots, AI applications are becoming increasingly sophisticated.</p>
+                        
+                        <h2>Emerging AI Technologies</h2>
+                        <p>Several cutting-edge AI technologies are poised to make even greater impacts in the near future:</p>
+                        <ul>
+                            <li><strong>Generative AI:</strong> Models like GPT can create human-like text, images, and even code, opening up new possibilities for content creation and problem-solving.</li>
+                            <li><strong>Explainable AI:</strong> As AI systems become more complex, there's growing demand for models that can explain their decisions in human-understandable terms.</li>
+                            <li><strong>AI-powered robotics:</strong> Combining AI with robotics will lead to more autonomous systems that can operate in unstructured environments.</li>
+                        </ul>
+                        
+                        <h2>The Future Workforce</h2>
+                        <p>One of the most discussed impacts of AI is its effect on jobs. While AI will certainly automate many routine tasks, it's also creating new types of employment. Future workers will need to develop skills that complement AI, such as creativity, emotional intelligence, and complex problem-solving.</p>
+                        
+                        <p>Moreover, as AI takes over repetitive tasks, humans will be freed to focus on higher-value work, potentially leading to more fulfilling careers.</p>
+                        
+                        <h2>Ethical Considerations</h2>
+                        <p>As AI becomes more powerful, questions about ethics and governance become increasingly important. Issues like algorithmic bias, privacy concerns, and the potential for misuse need to be addressed.</p>
+                        
+                        <p>Many experts advocate for the development of ethical AI frameworks and regulations to ensure that these technologies benefit society as a whole.</p>
+                        
+                        <p>The future of AI is both exciting and uncertain. What is clear is that AI will continue to evolve rapidly, bringing both opportunities and challenges. By understanding these developments, we can better prepare for the AI-driven future and ensure that these technologies serve humanity's best interests.</p>
+                    `
+                },
+                {
+                    id: 2,
+                    title: "Hidden Gems: A Backpacker's Guide to Southeast Asia",
+                    summary: "Discover the most breathtaking and less-traveled destinations in Southeast Asia that every backpacker should visit.",
+                    category: "Travel",
+                    author: "Mike Johnson",
+                    date: "April 28, 2023",
+                    likes: 178,
+                    comments: 0,
+                    image: "http://static.photos/travel/640x360/202",
+                    content: `
+                        <p>Southeast Asia is a backpacker's paradise, offering incredible diversity, rich cultures, and stunning landscapes. While popular destinations like Bangkok and Bali are amazing, there are countless hidden gems waiting to be discovered.</p>
+                        
+                        <h2>Off-the-Beaten-Path Destinations</h2>
+                        <p>Beyond the well-trodden tourist trails, Southeast Asia hides some of the world's most spectacular destinations. From pristine beaches to ancient temples, these lesser-known spots offer authentic experiences without the crowds.</p>
+                        
+                        <h2>Budget Travel Tips</h2>
+                        <p>Traveling on a budget in Southeast Asia is not only possible but can lead to more authentic experiences. Here are some tips to make your money go further while exploring these incredible destinations.</p>
+                        
+                        <p>Whether you're seeking adventure, culture, or simply a place to unwind, Southeast Asia's hidden gems offer something for every type of traveler.</p>
+                    `
+                },
+                {
+                    id: 3,
+                    title: "The Art of Mindful Eating",
+                    summary: "Learn how practicing mindfulness during meals can transform your relationship with food and improve your health.",
+                    category: "Food",
+                    author: "Sarah Williams",
+                    date: "June 2, 2023",
+                    likes: 192,
+                    comments: 0,
+                    image: "http://static.photos/food/640x360/303",
+                    content: `
+                        <p>Mindful eating is about more than just what you eat—it's about how you eat. This practice can transform your relationship with food and lead to better health outcomes.</p>
+                        
+                        <h2>What is Mindful Eating?</h2>
+                        <p>Mindful eating involves paying full attention to the experience of eating and drinking, both inside and outside the body. It's about being present in the moment and aware of your thoughts, feelings, and physical sensations.</p>
+                        
+                        <h2>Benefits of Mindful Eating</h2>
+                        <p>Research shows that mindful eating can help with weight management, reduce binge eating, and improve overall well-being. It can also enhance your enjoyment of food and help you develop a healthier relationship with eating.</p>
+                        
+                        <p>By practicing mindful eating, you can learn to listen to your body's hunger and fullness cues, make better food choices, and truly savor your meals.</p>
+                    `
+                }
+            ];
+        }
+    </script>
+</body>
+</html>
